@@ -1,6 +1,6 @@
 Welcome to the forecasting wiki!
 ### Envrionment
-Currently running servers:
+Currently running servers on https://notebooks.rmotr.com:
 
 `http://0.0.0.0:8888/?token=81b85dbb-aa85-4182-a849-9eee166d76f5 :: /app`
 
